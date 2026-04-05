@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="PH0uxK5n86DLA8lDZyWr">
+    <mxGraphModel dx="1042" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="User" vertex="1">
+          <mxGeometry height="946" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Booking App Interface" vertex="1">
+          <mxGeometry height="946" width="178" x="271" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-3" parent="mixP2wtKrmcT_bp9T9vt-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="172" width="10" x="84" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-4" parent="mixP2wtKrmcT_bp9T9vt-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="118" width="10" x="84" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-5" parent="mixP2wtKrmcT_bp9T9vt-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="364" width="10" x="84" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Booking System" vertex="1">
+          <mxGeometry height="946" width="150" x="570" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-7" parent="mixP2wtKrmcT_bp9T9vt-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="54" width="10" x="70" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-8" parent="mixP2wtKrmcT_bp9T9vt-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="54" width="10" x="70" y="379" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-9" parent="mixP2wtKrmcT_bp9T9vt-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="138" width="10" x="70" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-10" parent="mixP2wtKrmcT_bp9T9vt-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="54" width="10" x="70" y="733" as="geometry" />
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-11" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-3" value="Select Movie &amp; Showtime">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="236" y="129" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-12" parent="mixP2wtKrmcT_bp9T9vt-11" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-140" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-13" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-7" value="Request Seat Map">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="513" y="183" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-14" parent="mixP2wtKrmcT_bp9T9vt-13" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="2" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-148" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-15" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-3" value="Return Available Seats">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514" y="237" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-16" parent="mixP2wtKrmcT_bp9T9vt-15" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="3" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="132" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-17" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-1" value="Display Seat Map">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="237" y="291" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-18" parent="mixP2wtKrmcT_bp9T9vt-17" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="4" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="124" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-19" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-4" value="Select Preferred Seats">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="236" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-20" parent="mixP2wtKrmcT_bp9T9vt-19" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="5" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-140" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-21" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-8" value="Hold/Reserve Seats Temporary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="513" y="399" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-22" parent="mixP2wtKrmcT_bp9T9vt-21" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="6" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-148" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-23" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-8" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-4" value="Seats Locked (Go to Payment)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514" y="453" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-24" parent="mixP2wtKrmcT_bp9T9vt-23" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="7" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="132" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-25" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-5" value="Enter Payment Details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="236" y="507" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-26" parent="mixP2wtKrmcT_bp9T9vt-25" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="8" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-140" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-27" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-9" value="Process Payment Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="513" y="561" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-28" parent="mixP2wtKrmcT_bp9T9vt-27" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="9" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-148" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-29" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-9" style="curved=1;endArrow=block;rounded=0;" target="mixP2wtKrmcT_bp9T9vt-9" value="Verify &amp; Deduct Amount">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="615" />
+              <mxPoint x="700" y="645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-30" parent="mixP2wtKrmcT_bp9T9vt-29" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="10" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-31" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-5" value="Payment Successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-32" parent="mixP2wtKrmcT_bp9T9vt-31" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="11" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="132" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-33" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-10" value="Generate Ticket">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="513" y="753" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-34" parent="mixP2wtKrmcT_bp9T9vt-33" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="12" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-148" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-35" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-5" value="Ticket Data &amp; QR Code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514" y="807" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-36" parent="mixP2wtKrmcT_bp9T9vt-35" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="13" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="132" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-37" edge="1" parent="1" source="mixP2wtKrmcT_bp9T9vt-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="mixP2wtKrmcT_bp9T9vt-1" value="Send Ticket &amp; Confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="237" y="861" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mixP2wtKrmcT_bp9T9vt-38" parent="mixP2wtKrmcT_bp9T9vt-37" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="14" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="124" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

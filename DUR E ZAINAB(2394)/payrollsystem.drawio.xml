@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="KLN9HnfbglxDG8pj4rkt">
+    <mxGraphModel dx="1042" dy="1662" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="HR Manager" vertex="1">
+          <mxGeometry height="928" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Payroll System" vertex="1">
+          <mxGeometry height="928" width="150" x="357" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-3" parent="qSKSR9SrtBDCwwCl9Q6T-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="232" width="10" x="70" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-4" parent="qSKSR9SrtBDCwwCl9Q6T-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="64" width="10" x="70" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-5" parent="qSKSR9SrtBDCwwCl9Q6T-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="370" width="10" x="70" y="493" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Bank/Payment System" vertex="1">
+          <mxGeometry height="928" width="176" x="634" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-7" parent="qSKSR9SrtBDCwwCl9Q6T-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="54" width="10" x="83" y="631" as="geometry" />
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-8" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-3" value="Enter Employee Details &amp; Work Hours">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="272" y="129" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-9" parent="qSKSR9SrtBDCwwCl9Q6T-8" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-176" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-10" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-3" style="curved=1;endArrow=block;rounded=0;" target="qSKSR9SrtBDCwwCl9Q6T-3" value="Calculate Base Salary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="487" y="183" />
+              <mxPoint x="487" y="213" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-11" parent="qSKSR9SrtBDCwwCl9Q6T-10" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="2" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-12" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-3" style="curved=1;endArrow=block;rounded=0;" target="qSKSR9SrtBDCwwCl9Q6T-3" value="Apply Bonuses &amp; Deductions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="487" y="267" />
+              <mxPoint x="487" y="297" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-13" parent="qSKSR9SrtBDCwwCl9Q6T-12" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="3" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-14" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-1" value="Display Preliminary Salary Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="273" y="351" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-15" parent="qSKSR9SrtBDCwwCl9Q6T-14" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="4" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="160" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-16" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-4" value="Review &amp; Verify Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="272" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-17" parent="qSKSR9SrtBDCwwCl9Q6T-16" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="5" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-176" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-18" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-1" value="Data Verified Successfully">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="273" y="459" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-19" parent="qSKSR9SrtBDCwwCl9Q6T-18" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="6" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="160" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-20" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-5" value="Authorize Salary Generation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="272" y="513" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-21" parent="qSKSR9SrtBDCwwCl9Q6T-20" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="7" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-176" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-22" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-5" style="curved=1;endArrow=block;rounded=0;" target="qSKSR9SrtBDCwwCl9Q6T-5" value="Generate Digital Payslips">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="487" y="567" />
+              <mxPoint x="487" y="597" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-23" parent="qSKSR9SrtBDCwwCl9Q6T-22" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="8" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-24" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-7" value="Submit Payment Batch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="588" y="651" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-25" parent="qSKSR9SrtBDCwwCl9Q6T-24" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="9" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-150.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-26" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-5" value="Payment Processing Confirmed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="589" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-27" parent="qSKSR9SrtBDCwwCl9Q6T-26" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="10" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="134.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-28" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="qSKSR9SrtBDCwwCl9Q6T-1" value="Salary Processed &amp; Payslips Ready">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="273" y="759" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-29" parent="qSKSR9SrtBDCwwCl9Q6T-28" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="11" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="160" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-30" edge="1" parent="1" source="qSKSR9SrtBDCwwCl9Q6T-5" style="curved=1;endArrow=block;rounded=0;" target="qSKSR9SrtBDCwwCl9Q6T-5" value="Send Payslips to Employees">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="487" y="813" />
+              <mxPoint x="487" y="843" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qSKSR9SrtBDCwwCl9Q6T-31" parent="qSKSR9SrtBDCwwCl9Q6T-30" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="12" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

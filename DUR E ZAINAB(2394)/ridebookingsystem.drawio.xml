@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="JyPkzTZ0C6w6owsjl7SF">
+    <mxGraphModel dx="1042" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="User" vertex="1">
+          <mxGeometry height="1186" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Ride App Interface" vertex="1">
+          <mxGeometry height="1186" width="151" x="308" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-3" parent="bCCE-KsqvgdUcuAxVocV-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="172" width="10" x="70" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-4" parent="bCCE-KsqvgdUcuAxVocV-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="766" width="10" x="70" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Ride Dispatcher System" vertex="1">
+          <mxGeometry height="1186" width="185" x="590" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-6" parent="bCCE-KsqvgdUcuAxVocV-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="54" width="10" x="87" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-7" parent="bCCE-KsqvgdUcuAxVocV-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="300" width="10" x="87" y="379" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-8" parent="bCCE-KsqvgdUcuAxVocV-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="44" width="10" x="87" y="973" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Driver App" vertex="1">
+          <mxGeometry height="1186" width="150" x="831" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-10" parent="bCCE-KsqvgdUcuAxVocV-9" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="564" width="10" x="70" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-11" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-3" value="Enter Pickup &amp; Destination">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="129" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-12" parent="bCCE-KsqvgdUcuAxVocV-11" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-151.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-13" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-6" value="Request Fare &amp; Available Drivers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="543" y="183" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-14" parent="bCCE-KsqvgdUcuAxVocV-13" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="2" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-155" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-15" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-3" value="Return Estimates &amp; Driver List">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="544" y="237" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-16" parent="bCCE-KsqvgdUcuAxVocV-15" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="3" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="139" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-17" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-1" value="Display Options &amp; Fares">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="249" y="291" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-18" parent="bCCE-KsqvgdUcuAxVocV-17" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="4" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="135.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-19" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-4" value="Select Ride &amp; Confirm Booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-20" parent="bCCE-KsqvgdUcuAxVocV-19" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="5" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-151.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-21" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-7" value="Process Booking Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="543" y="399" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-22" parent="bCCE-KsqvgdUcuAxVocV-21" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="6" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-155" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-23" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-7" style="curved=1;endArrow=block;rounded=0;" target="bCCE-KsqvgdUcuAxVocV-7" value="Find Nearest Driver">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="737" y="453" />
+              <mxPoint x="737" y="483" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-24" parent="bCCE-KsqvgdUcuAxVocV-23" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="7" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-25" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-10" value="Assign Ride Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="537" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-26" parent="bCCE-KsqvgdUcuAxVocV-25" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="8" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-117.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-27" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-7" value="Accept Ride">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="806" y="591" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-28" parent="bCCE-KsqvgdUcuAxVocV-27" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="9" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="101.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-29" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-4" value="Ride Confirmed (Driver Details)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="544" y="645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-30" parent="bCCE-KsqvgdUcuAxVocV-29" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="10" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="139" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-31" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-10" value="Send User Location">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="803" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-32" parent="bCCE-KsqvgdUcuAxVocV-31" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="11" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-115.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-33" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-1" value="Notify User (Driver Assigned)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="249" y="753" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-34" parent="bCCE-KsqvgdUcuAxVocV-33" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="12" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="135.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-35" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-1" value="Notify User (Driver is Coming)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="807" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-36" parent="bCCE-KsqvgdUcuAxVocV-35" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="13" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="397" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-37" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-5" style="curved=1;endArrow=block;rounded=0;" target="bCCE-KsqvgdUcuAxVocV-5" value="Track GPS Coordinates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="733" y="909" />
+              <mxPoint x="733" y="939" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-38" parent="bCCE-KsqvgdUcuAxVocV-37" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="14" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-39" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-8" value="Mark Ride Completed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="804" y="993" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-40" parent="bCCE-KsqvgdUcuAxVocV-39" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="15" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="103.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-41" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-4" value="Final Fare &amp; Summary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="544" y="1047" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-42" parent="bCCE-KsqvgdUcuAxVocV-41" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="16" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="139" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-43" edge="1" parent="1" source="bCCE-KsqvgdUcuAxVocV-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="bCCE-KsqvgdUcuAxVocV-1" value="Show Receipt &amp; Rating Screen">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="249" y="1101" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-44" parent="bCCE-KsqvgdUcuAxVocV-43" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="17" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="135.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCCE-KsqvgdUcuAxVocV-45" parent="1" style="" value="Ride in Progress" vertex="1">
+          <mxGeometry height="48" width="861" x="40" y="827" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
